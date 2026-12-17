@@ -13,7 +13,7 @@ pipeline {
     stage('SonarQube') {
       steps {
         withSonarQubeEnv('SonarQube') {
-          bat 'mvn sonar:sonar -Dsonar.projectKey=second-IA -Dsonar.projectName=second-IA'
+          bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:4.0.0.4121:sonar -Dsonar.projectKey=second-IA -Dsonar.projectName=second-IA'
         }
       }
     }
