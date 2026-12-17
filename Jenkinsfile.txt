@@ -4,7 +4,7 @@ pipeline {
   environment { IMAGE = 'rathod69/second-ia' }
   stages {
     stage('Checkout') {
-      steps { git branch: 'main', url: 'https://github.com/rathod69/second-IA.git' }
+      steps { git branch: 'main', url: 'https://github.com/vvce24cseaiml0005-dot/second-IA.git' }
     }
     stage('Build & Test') {
       steps { bat 'mvn clean package' }
